@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practice MCQs | CEE ASP HUB</title>
+<meta name="description" content="Practice CEE MCQs for Physics, Chemistry, Botany, Zoology and MAT with instant answers.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html"><span class="mark">CEE</span><span>ASP <small>HUB</small></span></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="botany.html">Botany</a><a href="zoology.html">Zoology</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="tracker.html">Tracker</a><a href="mcqs.html" aria-current="page">MCQs</a></nav>
+</div></header>
+<main class="wrap"><div class="crumbs"><a href="index.html">Home</a> / MCQs</div>
+<div class="page-head"><h1>Practice MCQs</h1><p class="meta">Pick a subject, choose an answer and see the explanation right away.</p></div>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="score"><span id="score">Score: 0 / 0</span><button class="btn ghost" id="redo" type="button">Try again</button></div>
+<div id="quiz"></div>
+<script>
+(function(){
+  var DATA={"Physics": [{"q": "The SI unit of impulse is", "o": ["N·s", "J·s", "N/s", "W"], "a": 0, "w": "Impulse = force × time, so its unit is newton-second."}, {"q": "The dimensional formula of work is", "o": ["MLT⁻²", "ML²T⁻²", "ML²T⁻³", "ML⁻¹T⁻²"], "a": 1, "w": "Work = force × distance = (MLT⁻²)(L) = ML²T⁻²."}, {"q": "A force acts on a 2 kg mass and gives it an acceleration of 3 m/s². The force is", "o": ["1.5 N", "5 N", "6 N", "9 N"], "a": 2, "w": "F = ma = 2 × 3 = 6 N."}, {"q": "At constant temperature, the pressure of a fixed mass of gas is inversely proportional to its volume. This is", "o": ["Charles's law", "Boyle's law", "Gay-Lussac's law", "Avogadro's law"], "a": 1, "w": "Boyle's law: PV = constant at constant temperature."}, {"q": "Total internal reflection can occur when light travels from", "o": ["a rarer to a denser medium", "a denser to a rarer medium", "air to vacuum only", "any medium to any medium"], "a": 1, "w": "It needs a denser-to-rarer path and an angle of incidence above the critical angle."}, {"q": "Resistors of 4 Ω and 6 Ω are connected in parallel. The equivalent resistance is", "o": ["10 Ω", "5 Ω", "2.4 Ω", "1.2 Ω"], "a": 2, "w": "(4 × 6) / (4 + 6) = 2.4 Ω."}, {"q": "The photoelectric effect was explained by", "o": ["Einstein", "Rutherford", "Thomson", "Faraday"], "a": 0, "w": "Einstein used the photon (quantum) picture of light."}, {"q": "In an n-type semiconductor the majority charge carriers are", "o": ["holes", "electrons", "protons", "neutrons"], "a": 1, "w": "Donor impurities add free electrons."}], "Chemistry": [{"q": "Avogadro's number is approximately", "o": ["6.022 × 10²³", "6.022 × 10²⁰", "3.0 × 10⁸", "9.8 × 10¹⁰"], "a": 0, "w": "One mole contains 6.022 × 10²³ particles."}, {"q": "The hybridization of carbon in ethene (C₂H₄) is", "o": ["sp", "sp²", "sp³", "sp³d"], "a": 1, "w": "Each carbon forms a double bond and is trigonal planar, so sp²."}, {"q": "The pH of 0.01 M HCl solution is", "o": ["1", "2", "7", "12"], "a": 1, "w": "[H⁺] = 10⁻² M, so pH = 2."}, {"q": "The gas released when zinc reacts with dilute sulphuric acid is", "o": ["oxygen", "hydrogen", "sulphur dioxide", "carbon dioxide"], "a": 1, "w": "Zn + H₂SO₄ → ZnSO₄ + H₂."}, {"q": "According to VSEPR theory, the shape of NH₃ is", "o": ["linear", "trigonal planar", "trigonal pyramidal", "tetrahedral"], "a": 2, "w": "Three bond pairs and one lone pair give a trigonal pyramidal shape."}, {"q": "The functional group present in alcohols is", "o": ["–CHO", "–COOH", "–OH", "–NH₂"], "a": 2, "w": "Alcohols contain the hydroxyl (–OH) group."}, {"q": "The oxidation number of manganese in KMnO₄ is", "o": ["+2", "+4", "+6", "+7"], "a": 3, "w": "K (+1) + Mn + 4(–2) = 0, so Mn = +7."}, {"q": "Ammonia is manufactured industrially by", "o": ["Contact process", "Haber process", "Ostwald process", "Solvay process"], "a": 1, "w": "Haber process: N₂ + 3H₂ ⇌ 2NH₃ over an iron catalyst."}], "Botany": [{"q": "Photosynthesis takes place in", "o": ["mitochondria", "chloroplasts", "ribosomes", "lysosomes"], "a": 1, "w": "Chloroplasts contain chlorophyll and carry out photosynthesis."}, {"q": "The phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross is", "o": ["1 : 1", "3 : 1", "9 : 3 : 3 : 1", "1 : 2 : 1 only"], "a": 1, "w": "Complete dominance gives 3 dominant : 1 recessive."}, {"q": "The plant hormone that mainly promotes cell elongation is", "o": ["auxin", "abscisic acid", "ethylene", "cytokinin"], "a": 0, "w": "Auxin promotes cell elongation in stems and coleoptiles."}, {"q": "Binomial nomenclature was introduced by", "o": ["Aristotle", "Carl Linnaeus", "Charles Darwin", "Gregor Mendel"], "a": 1, "w": "Linnaeus gave the genus + species naming system."}, {"q": "Which group of plants lacks true vascular tissue?", "o": ["Pteridophytes", "Gymnosperms", "Bryophytes", "Angiosperms"], "a": 2, "w": "Bryophytes have no true xylem or phloem."}, {"q": "The scientific study of fungi is called", "o": ["phycology", "mycology", "bryology", "virology"], "a": 1, "w": "Mycology is the study of fungi."}, {"q": "Xylem mainly conducts", "o": ["food", "water and minerals", "hormones only", "oxygen"], "a": 1, "w": "Xylem carries water and dissolved minerals upward from the roots."}, {"q": "The nitrogen-fixing bacterium found in root nodules of legumes is", "o": ["Rhizobium", "Nitrosomonas", "Escherichia", "Lactobacillus"], "a": 0, "w": "Rhizobium lives symbiotically in legume root nodules."}], "Zoology": [{"q": "The vector of the malaria parasite Plasmodium is", "o": ["female Culex", "female Anopheles", "male Aedes", "housefly"], "a": 1, "w": "The female Anopheles mosquito transmits Plasmodium."}, {"q": "The earthworm belongs to phylum", "o": ["Platyhelminthes", "Nematoda", "Annelida", "Mollusca"], "a": 2, "w": "Earthworms are segmented worms in Annelida."}, {"q": "The number of bones in an adult human body is", "o": ["186", "206", "226", "256"], "a": 1, "w": "An adult skeleton has 206 bones."}, {"q": "The hormone from the pancreas that lowers blood glucose is", "o": ["glucagon", "insulin", "thyroxine", "adrenaline"], "a": 1, "w": "Insulin from beta cells lowers blood glucose."}, {"q": "The heart of a frog has how many chambers?", "o": ["two", "three", "four", "five"], "a": 1, "w": "Two atria and one ventricle."}, {"q": "The largest phylum in the animal kingdom is", "o": ["Mollusca", "Chordata", "Arthropoda", "Annelida"], "a": 2, "w": "Arthropoda has the most species."}, {"q": "The tissue forming the wall of the heart is", "o": ["smooth muscle", "cardiac muscle", "skeletal muscle", "cartilage"], "a": 1, "w": "Heart walls are made of cardiac muscle."}, {"q": "Which blood group is called the universal donor?", "o": ["AB positive", "O negative", "A positive", "B negative"], "a": 1, "w": "O negative has no A, B or Rh antigens."}], "MAT": [{"q": "Find the next number: 2, 4, 8, 16, ?", "o": ["24", "30", "32", "64"], "a": 2, "w": "Each number doubles."}, {"q": "Which is the odd one out: Apple, Mango, Potato, Banana?", "o": ["Apple", "Mango", "Potato", "Banana"], "a": 2, "w": "Potato is a vegetable; the others are fruits."}, {"q": "Find the next number: 1, 4, 9, 16, 25, ?", "o": ["30", "35", "36", "49"], "a": 2, "w": "Perfect squares: 6² = 36."}, {"q": "Book : Reading :: Fork : ?", "o": ["Eating", "Cooking", "Cutting", "Washing"], "a": 0, "w": "A book is used for reading; a fork is used for eating."}, {"q": "If 5 pens cost Rs 60, how much do 8 pens cost?", "o": ["Rs 80", "Rs 90", "Rs 96", "Rs 100"], "a": 2, "w": "One pen costs Rs 12, so 8 pens cost Rs 96."}]};
+  var names=Object.keys(DATA),cur=names[0],right=0,done=0;
+  var tabs=document.getElementById('tabs'),quiz=document.getElementById('quiz'),score=document.getElementById('score');
+  function upd(){score.textContent='Score: '+right+' / '+done+' answered (of '+DATA[cur].length+')'}
+  function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!==undefined)n.textContent=x;return n}
+  function render(){
+    right=0;done=0;quiz.textContent='';
+    [].forEach.call(tabs.children,function(b){b.setAttribute('aria-selected',b.textContent===cur?'true':'false')});
+    DATA[cur].forEach(function(item,qi){
+      var box=el('div','q');box.appendChild(el('p','',(qi+1)+'. '+item.q));
+      var opts=el('div','opts'),why=el('div','why');why.hidden=true;why.textContent=item.w;
+      item.o.forEach(function(t,oi){
+        var b=el('button','',String.fromCharCode(65+oi)+'. '+t);b.type='button';
+        b.addEventListener('click',function(){
+          [].forEach.call(opts.children,function(x,i){x.disabled=true;if(i===item.a)x.classList.add('right')});
+          if(oi===item.a){right++}else{b.classList.add('wrong')}
+          done++;why.hidden=false;upd();
+        });
+        opts.appendChild(b);
+      });
+      box.appendChild(opts);box.appendChild(why);quiz.appendChild(box);
+    });
+    upd();
+  }
+  names.forEach(function(n){var b=el('button','',n);b.type='button';b.setAttribute('role','tab');b.addEventListener('click',function(){cur=n;render()});tabs.appendChild(b)});
+  document.getElementById('redo').addEventListener('click',render);
+  render();
+})();
+</script></main>
+<footer class="site"><div class="wrap">
+<span>CEE ASP HUB. Videos belong to their original creators on YouTube.</span>
+</div></footer>
+</body></html>
